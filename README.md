@@ -1,4 +1,4 @@
-# 清忆 · 内存优化
+# 清忆 · 内存优化(Deepseek v4.1 Flash)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
