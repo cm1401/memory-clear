@@ -1,0 +1,71 @@
+GitHub 网页上传步骤（不需要 Git）
+================================
+
+准备：把当前这个文件夹「QingYi-GitHub」里的内容上传到 GitHub。
+不要上传外面的 清忆-内存优化-1.0.0.zip，那个放到 Releases。
+
+一、创建仓库
+
+1. 打开 https://github.com/new
+2. Repository name 建议：qingyi-memory
+   （也可以用 qingyi-memclean、qingyi-optimizer）
+3. Description 可以填：
+   清忆：Windows 原生内存优化与托盘工具（C++ / Win32）
+4. 选择 Public 或 Private。
+   想让所有人下载 exe，就选 Public。
+5. 不要勾选 Add a README file、Add .gitignore、Choose a license。
+6. 点 Create repository。
+
+二、上传文件
+
+1. 新仓库页面点「uploading an existing file」。
+2. 打开本地「QingYi-GitHub」文件夹。
+3. 全选里面的所有内容（Ctrl+A），拖到 GitHub 上传框。
+   注意：拖的是文件夹里面的内容，不要把「QingYi-GitHub」这个外层文件夹拖进去，
+   否则 README 会多一层目录。
+4. 底部 Commit changes 填：Initial commit
+5. 点 Commit changes，等上传完成。
+
+上传后仓库根目录应该是：
+  README.md
+  LICENSE
+  清忆.exe
+  使用说明.txt
+  app.rc / app.manifest
+  src/
+  assets/
+  preview-overview.png
+  preview-settings.png
+  .gitignore
+
+三、发布 Release（可选，但推荐）
+
+1. 仓库右侧点 Releases → Create a new release。
+2. Tag 填 v1.0.0，标题填「清忆 1.0.0」。
+3. 点 Attach binaries，选择：
+   C:\Users\13953\Documents\deepseek-harness\default-workspace\清忆-内存优化-1.0.0.zip
+4. 点 Publish release。
+
+这样别人不用编译，直接下 ZIP 就能用。
+
+四、仓库设置建议
+
+- About 里填简介，并加 Topics：
+  windows, cpp, win32, memory, memory-optimizer, tray, qingyi
+- 要开源就选 Public；只想自己用选 Private。
+
+五、LICENSE
+
+已经附带 MIT License：
+- 别人可以自由使用、修改、分发、商用
+- 必须保留 LICENSE 文件和版权声明
+- 版权人写的是 cm1401
+
+如果你更想用 GPL-3.0，告诉我，我替换。
+
+六、验证
+
+上传完成后：
+1. 点 README.md，确认截图和 LICENSE 徽章能显示。
+2. 点 清忆.exe → Download raw file，下载后能正常打开。
+3. 点 Releases，确认 ZIP 能下载。
